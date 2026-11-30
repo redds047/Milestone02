@@ -56,7 +56,7 @@ Argentina is listed twice ("Argentina" and "Argentine") with different values. I
 ### Matching the two sources
 The UCI names don't match standard names (`UK`, `Burkina`, and the original file's typo `Parguay`). 138 matched automatically; I mapped the other 55 by hand in `src/uci.py`. Result: **186 countries in both**, 7 only in UCI, 69 only in the images.
 
-## 6. Observations
+## 5. Observations
 - Red is on 79% of flags, and 38% have both red and green.
 - The most affected flags under deuteranopia are Equatorial Guinea, Azerbaijan and the Central African Republic, where the red and green bands turn into nearly the same olive.
 - In PCA, at-risk flags are mixed in with safe ones, so the UCI design features alone may not predict risk well.
